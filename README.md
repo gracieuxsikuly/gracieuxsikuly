@@ -97,13 +97,15 @@ I design and deploy **end-to-end geospatial systems** — from spatial databases
 <div align="center">
 
 <a href="https://github.com/gracieuxsikuly">
-  <img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=gracieuxsikuly&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=gracieuxsikuly&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" />
 </a>
+
 <a href="https://github.com/gracieuxsikuly">
-  <img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=gracieuxsikuly&layout=compact&langs_count=8&theme=algolia"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gracieuxsikuly&layout=compact&langs_count=8&theme=algolia" />
 </a>
-<a href="https://github.com/gracieuxsikuly">
-  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=gracieuxsikuly&theme=radical&date_format=j%20M%5B%20Y%5D"/>
+
+<a href="https://streak-stats.demolab.com/?user=gracieuxsikuly&theme=radical&date_format=j%20M%5B%20Y%5D">
+  <img height="170" src="https://streak-stats.demolab.com/?user=gracieuxsikuly&theme=radical&date_format=j%20M%5B%20Y%5D" />
 </a>
 
 </div>
