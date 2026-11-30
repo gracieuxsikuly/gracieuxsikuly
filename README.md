@@ -101,7 +101,7 @@ I design and deploy **end-to-end geospatial systems** — from spatial databases
 </a>
 
 <a href="https://github.com/gracieuxsikuly">
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gracieuxsikuly&layout=compact&langs_count=8&theme=algolia" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gracieuxsikuly&layout=compact&langs_count=15&theme=algolia" />
 </a>
 
 <a href="https://streak-stats.demolab.com/?user=gracieuxsikuly&theme=radical&date_format=j%20M%5B%20Y%5D">
